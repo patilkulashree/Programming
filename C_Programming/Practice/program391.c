@@ -31,7 +31,7 @@ int main()
    Update(ptr,isize);
    printf("Array after updation:\n");
 
-   for(icnt = 0 ;icnt < isize ; icnt++);
+   for(icnt = 0 ;icnt < isize ; icnt++)
    {
      printf("%d\n",ptr[icnt]);
    }
