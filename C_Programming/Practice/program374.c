@@ -46,7 +46,7 @@ int main()
    {
      printf("It is present :\n");
    }
-   else
+   elsem
    {
     printf("It is not a present :\n");
    }
