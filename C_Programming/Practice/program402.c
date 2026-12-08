@@ -11,7 +11,7 @@ void ReverseDisplay(char *str)
 
  str = str + (ilength - 1);
 
- while(ilength != 0)
+ while (ilength != 0)
  {
    printf("%s\n",str);
    str--;

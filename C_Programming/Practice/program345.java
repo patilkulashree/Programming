@@ -19,6 +19,7 @@ class program345
      Scanner scanner = null;
 
      scanner = new scanner(System.in);
+
      System.out.println("Enter the number of elements :\n");
  
      isize = scanner.nextInt();
