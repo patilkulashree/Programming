@@ -15,3 +15,4 @@ int main()
   printf("%d\n",sizeof(obj));
   return EXIT_SUCCESS;
 }
+N
